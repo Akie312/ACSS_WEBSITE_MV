@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Contact Us | ACSS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <a href="../index.html"><img src="../Images/Logos/LOGO.png" width="50" height="40" alt="ACSS"></a>
+    <div class="buttoncontainer">
+        <a class="headerBtn" id="unselected" href="home.html">Home</a>
+        <a class="headerBtn" id="unselected" href="about.html">About Us</a>
+        <a class="headerBtn" id="unselected" href="whatwedo.html">What We Do</a>
+        <a class="headerBtn" id="unselected" href="activities.html">Activities</a>
+        <a class="headerBtn" id="unselected" href="officers.html">Officers</a>
+        <a class="headerBtn" id="unselected" href="events.html">News &amp; Events</a>
+        <a class="headerBtn" id="selected"   href="contact.html">Contact Us</a>
+        <a class="headerBtn" id="unselected" href="developers.html">Developers</a>
+    </div>
+</header>
+
+<main class="contactPage">
+    <div class="pageHero">
+        <span class="heroEyebrow">Get In Touch</span>
+        <h1 class="heroTitle">Contact Us</h1>
+        <p class="heroSub">Have questions, suggestions, or want to collaborate? Reach out through the channels below.</p>
+    </div>
+
+    <div class="pageSection reveal">
+        <div class="twoCol">
+            <div>
+                <span class="secLabel">Direct Reach</span>
+                <h2 class="colTitle" style="font-size:1.25rem;margin-bottom:1.5rem;">Contact Information</h2>
+                <ul class="rowList">
+                    <li style="display:flex;align-items:center;gap:1rem;grid-template-columns:unset;">
+                        <img src="../Images/Logos/icon-phone.png" width="22" class="pixelicon" alt="Phone">
+                        <div>
+                            <span class="rowName" style="display:block;">Phone</span>
+                            <span class="rowDesc">0969 609 0641</span>
+                        </div>
+                    </li>
+                    <li style="display:flex;align-items:center;gap:1rem;grid-template-columns:unset;">
+                        <img src="../Images/Logos/icon-email.png" width="22" class="pixelicon" alt="Email">
+                        <div>
+                            <span class="rowName" style="display:block;">Email</span>
+                            <span class="rowDesc"><a href="mailto:acss.uecal2526@gmail.com" style="color:#888;">acss.uecal2526@gmail.com</a></span>
+                        </div>
+                    </li>
+                    <li style="display:flex;align-items:center;gap:1rem;grid-template-columns:unset;">
+                        <img src="../Images/Logos/LOGO.png" width="22" class="pixelicon" alt="Web">
+                        <div>
+                            <span class="rowName" style="display:block;">Website</span>
+                            <span class="rowDesc"><a href="https://acssofficialwebsite2526.vercel.app" target="_blank" style="color:#888;">acssofficialwebsite2526.vercel.app</a></span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div>
+                <span class="secLabel">Socials</span>
+                <h2 class="colTitle" style="font-size:1.25rem;margin-bottom:.75rem;">Connect with Us</h2>
+                <p class="colText" style="margin-bottom:1.5rem;">Stay updated with our latest events and announcements through our social media platforms.</p>
+                <div class="contact-social-links">
+                    <a href="https://www.facebook.com/UEACSS/" target="_blank" class="contact-card-link">
+                        <img src="../Images/Logos/icon-fb.png" class="pixelicon" width="28" alt="Facebook">
+                        <span>Facebook — @UEACSS</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <img src="../Images/Logos/logo.png" width="80" height="72" alt="ACSS">
+    <span class="footerText">Association Of Computer Studies Students — University of The East Caloocan.</span>
+    <div class="horizontalStore">
+        <a href="https://www.facebook.com/UEACSS/" target="_blank" class="pixelicon"><img src="../Images/Logos/icon-fb.png" width="22" alt="Facebook"></a>
+        &nbsp;|&nbsp;
+        <a href="tel:09696090641" class="pixelicon"><img src="../Images/Logos/icon-phone.png" width="22" alt="Phone"></a> 0969 609 0641
+        &nbsp;&nbsp;
+        <a href="mailto:acss.uecal2526@gmail.com" class="pixelicon"><img src="../Images/Logos/icon-email.png" width="22" alt="Email"></a> acss.uecal2526@gmail.com
+    </div>
+</footer>
+<script>
+    const obs = new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+    document.querySelectorAll('.reveal,.reveal-left,.reveal-right').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
